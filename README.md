@@ -143,3 +143,9 @@ Interests: Embedded Systems, Robotics and IoT
 *Sensor-based navigation and automatic directional correction along a curved track.*
 
 All images are original frames extracted from the physical prototype demonstration video.
+
+## Demonstration Video
+
+https://github.com/user-attachments/assets/a47d8783-4116-430f-a6e3-f1922e0ecc08
+
+The following demonstration showcases the autonomous line-following robot navigating a curved track using real-time infrared sensor feedback and independent motor control.
