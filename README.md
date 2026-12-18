@@ -121,3 +121,25 @@ Shlok Shukla
 B.Tech Electronics and Communication Engineering
 
 Interests: Embedded Systems, Robotics and IoT
+
+## Project Gallery
+
+### Completed Robotic Prototype
+
+<img src="line-following-prototype.jpg" width="450" alt="Line following robot prototype">
+
+*Completed Arduino Uno-based autonomous line-following robot.*
+
+### Hardware Integration
+
+<img src="hardware-integration.jpg" width="450" alt="Hardware integration">
+
+*Arduino Uno, L298N motor driver, geared DC motors, battery pack and IR sensor integration.*
+
+### Autonomous Track Navigation
+
+<img src="autonomous-track-navigation.jpg" width="450" alt="Autonomous track navigation">
+
+*Sensor-based navigation and automatic directional correction along a curved track.*
+
+All images are original frames extracted from the physical prototype demonstration video.
