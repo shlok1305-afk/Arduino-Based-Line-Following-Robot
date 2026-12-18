@@ -86,11 +86,49 @@ The physical prototype was demonstrated on a curved black track to showcase its 
 
 ## Source Code
 
-The original firmware is no longer available.
+[View Arduino Firmware](line_follower_reference.ino)
 
-The reconstructed Arduino firmware included in this repository is intended to demonstrate the sensor-based navigation and motor control principles of the original project.
+The original project firmware is no longer available. This AI-assisted reference implementation reconstructs the control principles of the original robotic prototype.
 
-The reconstructed implementation has not been validated on the original hardware.
+### Firmware Features
+
+- Dual infrared sensor interfacing
+- PWM-based motor speed control
+- Differential steering
+- Sensor debouncing
+- Configurable sensor polarity
+- Serial Monitor diagnostics
+
+### Reference GPIO Configuration
+
+| Component | Arduino Pin |
+|---|---|
+| Left IR Sensor | D2 |
+| Right IR Sensor | D4 |
+| L298N ENA | D5 |
+| L298N ENB | D6 |
+| L298N IN1 | D7 |
+| L298N IN2 | D8 |
+| L298N IN3 | D9 |
+| L298N IN4 | D10 |
+
+### Sensor Decision Logic
+
+| Left Sensor | Right Sensor | Robot Action |
+|---|---|---|
+| White | White | Forward |
+| Black | White | Left correction |
+| White | Black | Right correction |
+| Black | Black | Stop |
+
+This configuration assumes that the sensors straddle a narrow black track.
+
+### Firmware Validation and Limitations
+
+- Control logic verified through computer-based mock testing.
+- Original GPIO mapping and calibration values are unavailable.
+- Reconstructed firmware requires Arduino compilation and physical hardware validation.
+- Two digital IR sensors cannot reliably distinguish all lost-line conditions.
 
 ## Learning Outcomes
 
